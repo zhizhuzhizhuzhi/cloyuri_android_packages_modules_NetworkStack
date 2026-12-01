@@ -1,0 +1,8 @@
+{
+  "path": "packages/modules/NetworkStack",
+  "repository": "cloyuri_android_packages_modules_NetworkStack",
+  "source_revision": "b4b531188609ae84a2f9d0955f05f98c3157042c",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}

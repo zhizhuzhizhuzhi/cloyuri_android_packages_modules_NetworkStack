@@ -1,0 +1,13 @@
+Cloyuri OS source publication
+
+Android source path: packages/modules/NetworkStack
+
+This is a current-tree source snapshot, not the full upstream commit history.
+Existing copyright and license notices remain applicable. Cloyuri-authored
+additions are provided under Apache-2.0 unless a file states otherwise.
+Third-party code is not relicensed by this notice.
+
+CLOYURI_PUBLICATION.json records the source revision and any excluded
+prebuilt dependencies. Obtain such dependencies separately from an authorized
+source; this repository alone is not a complete, validated ROM build.
+No user release signing keys, user keybox or account credentials are included.
